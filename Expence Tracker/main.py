@@ -1,4 +1,6 @@
 from datetime import datetime
+import pandas as pd
+
 
 FILE_NAME="expenses.csv"
 
